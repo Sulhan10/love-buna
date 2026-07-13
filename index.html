@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ff6fa5" />
+  <title>Untuk Buna ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="hearts-container" aria-hidden="true"></div>
+
+  <main>
+    <section id="opening" class="screen active">
+      <div class="glass-card intro-card">
+        <div class="mini-heart">💗</div>
+        <p class="eyebrow">Sebuah kejutan kecil dari Ayah</p>
+        <h1>Halo Istriku...</h1>
+        <p class="opening-text">Buna, buka ini yaaaaa........</p>
+        <button id="startBtn" class="primary-btn">Buka Kejutannya ❤️</button>
+        <p class="hint">Tekan tombolnya, lalu aktifkan suara ya, Sayang.</p>
+      </div>
+    </section>
+
+    <section id="quiz" class="screen">
+      <div class="glass-card quiz-card">
+        <p class="eyebrow">Pertanyaan paling penting</p>
+        <h2>Siapa perempuan paling cantik, paling manis, dan paling Ayah sayang di dunia?</h2>
+        <div class="answers" id="answersArea">
+          <button class="answer wrong">Tetangga 😜</button>
+          <button class="answer correct">Buna ❤️</button>
+          <button class="answer wrong">Artis Korea 😆</button>
+        </div>
+        <p id="quizMessage" class="quiz-message"></p>
+      </div>
+    </section>
+
+    <section id="memory" class="screen">
+      <div class="glass-card wide-card">
+        <p class="eyebrow">Perjalanan kita</p>
+        <h2>Dari 1 November 2022 hingga selamanya</h2>
+
+        <div class="timeline">
+          <article>
+            <span>01.11.2022</span>
+            <h3>Hari ketika cerita kita dimulai</h3>
+            <p>Hari ketika dua hati mulai berjalan ke arah yang sama.</p>
+          </article>
+          <article>
+            <span>21.06.2024</span>
+            <h3>Hari ketika Buna menjadi istri Ayah</h3>
+            <p>Hari yang mengubah kata “aku dan kamu” menjadi “kita”.</p>
+          </article>
+          <article>
+            <span>Hari ini</span>
+            <h3>Ayah masih memilih Buna</h3>
+            <p>Dan akan terus memilih Buna, lagi dan lagi, setiap hari.</p>
+          </article>
+        </div>
+
+        <div class="photo-grid">
+          <figure>
+            <img src="assets/foto1.jpeg" alt="Kenangan Ayah dan Buna 1" onerror="this.parentElement.classList.add('placeholder')" />
+            <figcaption>Kenangan pertama</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/foto2.jpeg" alt="Kenangan Ayah dan Buna 2" onerror="this.parentElement.classList.add('placeholder')" />
+            <figcaption>Hari paling bahagia</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/foto3.jpeg" alt="Kenangan Ayah dan Buna 3" onerror="this.parentElement.classList.add('placeholder')" />
+            <figcaption>Kita, sampai tua</figcaption>
+          </figure>
+        </div>
+
+        <button id="letterBtn" class="primary-btn">Baca Surat dari Ayah 💌</button>
+      </div>
+    </section>
+
+    <section id="letter" class="screen">
+      <div class="glass-card letter-card">
+        <p class="eyebrow">Untuk Buna, rumah ternyaman Ayah</p>
+        <h2>Surat kecil untuk istriku</h2>
+        <div id="typedLetter" class="typed-letter"></div>
+        <button id="counterBtn" class="primary-btn hidden">Lihat Berapa Lama Kita Bersama ⏳</button>
+      </div>
+    </section>
+
+    <section id="counter" class="screen">
+      <div class="glass-card counter-card">
+        <p class="eyebrow">Sejak kisah kita dimulai</p>
+        <h2>Ayah sudah mencintai Buna selama...</h2>
+        <div class="counter-grid">
+          <div><strong id="daysTogether">0</strong><span>hari</span></div>
+          <div><strong id="hoursTogether">0</strong><span>jam</span></div>
+          <div><strong id="minutesTogether">0</strong><span>menit</span></div>
+          <div><strong id="secondsTogether">0</strong><span>detik</span></div>
+        </div>
+        <p class="counter-note">Dan semua waktu itu masih belum cukup untuk menyayangi Buna.</p>
+        <button id="finalBtn" class="primary-btn">Ada Satu Hal Lagi... ✨</button>
+      </div>
+    </section>
+
+    <section id="finale" class="screen">
+      <canvas id="fireworks"></canvas>
+      <div class="final-content">
+        <p class="eyebrow">Dari Ayah, untuk Buna</p>
+        <h1>I LOVE YOU<br /><span>ISTRIKU</span></h1>
+        <p>Terima kasih sudah hadir, bertahan, dan menjadi rumah bagi Ayah.</p>
+        <p class="forever">Hari ini, besok, dan selamanya. ❤️</p>
+        <button id="replayBtn" class="secondary-btn">Ulangi dari Awal</button>
+      </div>
+    </section>
+  </main>
+
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/bermuara.mp3" type="audio/mpeg" />
+  </audio>
+
+  <button id="musicToggle" class="music-toggle" aria-label="Putar atau jeda musik">🔊</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
